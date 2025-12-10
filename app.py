@@ -17,7 +17,9 @@ def users():
         {"id": 1, "name": "John Doe", "email": "john@example.com"},
         {"id": 2, "name": "Jane Smith", "email": "jane@example.com"},
         {"id": 3, "name": "Bob Johnson", "email": "bob@example.com"},
-        {"id": 4, "name": "jilatchaya   Sonsang", "email": "j.geny90@gmail.com"}
+        {"id": 4, "name": "bobe Johnson", "email": "bobee@example.com"},
+        {"id": 5, "name": "jilatchaya   Sonsang", "email": "j.geny90@gmail.com"}
+        
     ]
     return jsonify(users_list)
 if __name__ == '__main__':
